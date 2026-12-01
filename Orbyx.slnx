@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Orbyx.App/Orbyx.App.csproj" />
+    <Project Path="src/Orbyx.Core/Orbyx.Core.csproj" />
+    <Project Path="src/Orbyx.Platform/Orbyx.Platform.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Orbyx.Tests/Orbyx.Tests.csproj" />
+  </Folder>
+</Solution>

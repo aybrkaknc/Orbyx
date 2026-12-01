@@ -1,0 +1,7 @@
+EnumDisplayMonitors
+GetMonitorInfo
+EnumDisplayDevices
+GetDpiForMonitor
+MONITORINFOEXW
+DISPLAY_DEVICEW
+EDD_GET_DEVICE_INTERFACE_NAME
